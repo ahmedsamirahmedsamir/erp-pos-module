@@ -1,6 +1,4 @@
-import React from 'react'
 import { useQuery } from '@tanstack/react-query'
-import { Clock, DollarSign, Receipt } from 'lucide-react'
 import { api, LoadingSpinner, StatusBadge } from '@erp-modules/shared'
 
 export function POSSessionDetail({ sessionId }: { sessionId: string }) {

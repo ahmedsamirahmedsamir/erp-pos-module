@@ -1,4 +1,3 @@
-import React from 'react'
 import { ShoppingCart, DollarSign, Users, TrendingUp, Receipt, CreditCard, Package, BarChart3 } from 'lucide-react'
 import { ModuleDashboard, useModuleQuery } from '@erp-modules/shared'
 import { OverviewTab } from './tabs/OverviewTab'

@@ -11,20 +11,21 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "@erp-modules/shared": "file:../shared",
+    "@erp-modules/shared": "https://codeload.github.com/ahmedsamirahmedsamir/erp-shared-module/tar.gz/98ea78cb3d9cbad74aafc0f977f2ca649107f459",
     "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "react-dom": "^18.2.0",
+    "@tanstack/react-query": "^5.90.5",
+    "lucide-react": "^0.548.0"
   },
   "devDependencies": {
     "@types/react": "^18.2.47",
     "@types/react-dom": "^18.2.18",
     "@vitejs/plugin-react": "^4.2.1",
     "typescript": "^5.3.3",
-    "vite": "^5.0.11"
+    "vite": "^6.4.6"
   },
   "peerDependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   }
 }
-

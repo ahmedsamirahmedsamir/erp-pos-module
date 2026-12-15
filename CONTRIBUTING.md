@@ -12,9 +12,9 @@ Which terminal, shift or receipt action is affected? Give the reviewer a concret
 
 ## Local verification
 
-The UI depends on `@erp-modules/shared` at `../shared`. Check out [erp-shared-module](https://github.com/ahmedsamirahmedsamir/erp-shared-module) under that sibling name and build it before installing the UI dependencies. Keep installed packages and generated bundles out of the diff.
+Run `npm ci` to install the locked packages, including the pinned [Shared revision](https://github.com/ahmedsamirahmedsamir/erp-shared-module/tree/98ea78cb3d9cbad74aafc0f977f2ca649107f459). Keep installed packages and generated bundles out of the diff.
 
-For the UI, run `npm run type-check` and `npm run build`. For Go changes, run `go test ./...` from the module root with the required ERP dependencies available.
+Run `npm run type-check` and `npm run build`. With Go 1.24 or later, run `go test ./...` and `bash build.sh` on a platform with Go plugin support. Build the loader and all plugins with the same Go toolchain and matching shared dependency versions. The exported `Handler` factory returns a concrete plugin pointer. Loaders that assert the former SDK factory type must adapt.
 
 Review the [MIT license](LICENSE) and preserve existing attribution.
 

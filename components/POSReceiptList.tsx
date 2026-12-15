@@ -1,4 +1,3 @@
-import React from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { FileText, Download, Printer } from 'lucide-react'
 import { api, DataTable, LoadingSpinner } from '@erp-modules/shared'
@@ -53,7 +52,7 @@ export function POSReceiptList() {
     {
       id: 'actions',
       header: 'Actions',
-      cell: ({ row }: any) => (
+      cell: () => (
         <div className="flex items-center space-x-2">
           <button className="p-1 text-blue-600 hover:text-blue-800" title="Download">
             <Download className="h-4 w-4" />

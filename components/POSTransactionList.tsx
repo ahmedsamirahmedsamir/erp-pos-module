@@ -1,4 +1,3 @@
-import React from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { Receipt } from 'lucide-react'
 import { api, DataTable, LoadingSpinner, StatusBadge, ActionButtons } from '@erp-modules/shared'
@@ -63,7 +62,7 @@ export function POSTransactionList() {
     {
       id: 'actions',
       header: 'Actions',
-      cell: ({ row }: any) => <ActionButtons onView={() => {}} />,
+      cell: () => <ActionButtons onView={() => {}} />,
     },
   ]
 
