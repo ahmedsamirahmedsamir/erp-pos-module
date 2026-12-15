@@ -1,6 +1,5 @@
-import React from 'react'
 import { useQuery } from '@tanstack/react-query'
-import { Clock, User, DollarSign } from 'lucide-react'
+import { User } from 'lucide-react'
 import { api, DataTable, LoadingSpinner, StatusBadge, ActionButtons } from '@erp-modules/shared'
 
 interface POSSession {
@@ -67,7 +66,7 @@ export function POSSessionList() {
     {
       id: 'actions',
       header: 'Actions',
-      cell: ({ row }: any) => <ActionButtons onView={() => {}} onEdit={() => {}} />,
+      cell: () => <ActionButtons onView={() => {}} onEdit={() => {}} />,
     },
   ]
 

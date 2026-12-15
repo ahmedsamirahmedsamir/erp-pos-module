@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react'
+import { useState } from 'react'
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
-import { Plus, Minus, Trash2, CreditCard, DollarSign, Receipt, User, Search } from 'lucide-react'
+import { Plus, Minus, Trash2, CreditCard, User, Search } from 'lucide-react'
 import { api } from '@erp-modules/shared'
 
 interface Product {
@@ -17,24 +17,13 @@ interface CartItem {
   subtotal: number
 }
 
-interface POSTransaction {
-  id: string
-  transaction_number: string
-  customer_id: string
-  subtotal: number
-  tax_amount: number
-  discount_amount: number
-  total_amount: number
-  payment_method: string
-}
-
 export function POSTerminal() {
   const [cart, setCart] = useState<CartItem[]>([])
   const [searchQuery, setSearchQuery] = useState('')
   const [selectedCustomer, setSelectedCustomer] = useState('')
   const [paymentMethod, setPaymentMethod] = useState('cash')
   const [discountAmount, setDiscountAmount] = useState(0)
-  const [taxRate, setTaxRate] = useState(0.08) // 8% tax
+  const [taxRate] = useState(0.08) // 8% tax
   const queryClient = useQueryClient()
 
   // Fetch products

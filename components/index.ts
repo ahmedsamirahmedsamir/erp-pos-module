@@ -1,5 +1,5 @@
-export { AdvancedPOSManagement as POSDashboard } from './POSDashboard'
-export { EnhancedPOSTerminal as POSTerminal } from './POSTerminal'
+export { default as POSDashboard } from './POSDashboard'
+export { POSTerminal } from './POSTerminal'
 export { POSSessionList } from './POSSessionList'
 export { POSSessionDetail } from './POSSessionDetail'
 export { POSTransactionList } from './POSTransactionList'

@@ -1,6 +1,5 @@
-import React from 'react'
 import { useQuery } from '@tanstack/react-query'
-import { DollarSign, Lock, Unlock } from 'lucide-react'
+import { Lock, Unlock } from 'lucide-react'
 import { api, DataTable, LoadingSpinner, StatusBadge } from '@erp-modules/shared'
 
 interface CashDrawer {

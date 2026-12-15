@@ -1,4 +1,3 @@
-import React from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { Plus, Percent } from 'lucide-react'
 import { api, DataTable, LoadingSpinner, StatusBadge, ActionButtons } from '@erp-modules/shared'
@@ -65,7 +64,7 @@ export function POSDiscountManagement() {
     {
       id: 'actions',
       header: 'Actions',
-      cell: ({ row }: any) => <ActionButtons onEdit={() => {}} onDelete={() => {}} />,
+      cell: () => <ActionButtons onEdit={() => {}} onDelete={() => {}} />,
     },
   ]
 

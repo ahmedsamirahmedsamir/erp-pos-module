@@ -1,4 +1,3 @@
-import React from 'react'
 import { ShoppingCart } from 'lucide-react'
 
 export function TerminalTab() {

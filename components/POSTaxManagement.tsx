@@ -1,4 +1,3 @@
-import React from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { Plus, Calculator } from 'lucide-react'
 import { api, DataTable, LoadingSpinner, StatusBadge, ActionButtons } from '@erp-modules/shared'
@@ -53,7 +52,7 @@ export function POSTaxManagement() {
     {
       id: 'actions',
       header: 'Actions',
-      cell: ({ row }: any) => <ActionButtons onEdit={() => {}} onDelete={() => {}} />,
+      cell: () => <ActionButtons onEdit={() => {}} onDelete={() => {}} />,
     },
   ]
 

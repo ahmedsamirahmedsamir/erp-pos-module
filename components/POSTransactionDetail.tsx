@@ -1,6 +1,4 @@
-import React from 'react'
 import { useQuery } from '@tanstack/react-query'
-import { Receipt } from 'lucide-react'
 import { api, LoadingSpinner } from '@erp-modules/shared'
 
 export function POSTransactionDetail({ transactionId }: { transactionId: string }) {
