@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a reproducible problem with a small example.
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "Use [private reporting](https://github.com/ahmedsamirahmedsamir/erp-pos-module/security/advisories/new) for security issues. Remove secrets, private URLs and personal data before posting."
+  - type: textarea
+    id: detail-1
+    attributes:
+      label: "Which terminal, shift or receipt action is affected?"
+      description: "A test basket, discount, simulated payment method and expected total without payment data."
+    validations:
+      required: true
+  - type: textarea
+    id: detail-2
+    attributes:
+      label: "Steps to reproduce"
+      description: "Include the version or commit and the shortest sequence someone else can follow."
+    validations:
+      required: true
+  - type: textarea
+    id: detail-3
+    attributes:
+      label: "Expected result"
+      description: "What should happen and why?"
+    validations:
+      required: true
+  - type: textarea
+    id: detail-4
+    attributes:
+      label: "Actual result"
+      description: "What happened instead? Include only sanitized output or screenshots."
+    validations:
+      required: true

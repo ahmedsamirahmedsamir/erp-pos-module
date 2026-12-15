@@ -1,0 +1,28 @@
+name: Feature request
+description: Describe a use case and a way to verify the improvement.
+labels: ["enhancement", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "Use [private reporting](https://github.com/ahmedsamirahmedsamir/erp-pos-module/security/advisories/new) for security issues. Remove secrets, private URLs and personal data before posting."
+  - type: textarea
+    id: detail-1
+    attributes:
+      label: "Problem to solve"
+      description: "Which terminal, shift or receipt action is affected? Who is affected and what are they trying to do?"
+    validations:
+      required: true
+  - type: textarea
+    id: detail-2
+    attributes:
+      label: "Proposed behavior"
+      description: "Describe the smallest useful change and any workarounds you considered."
+    validations:
+      required: true
+  - type: textarea
+    id: detail-3
+    attributes:
+      label: "How to check the result"
+      description: "Give a concrete example that shows when the proposal works."
+    validations:
+      required: true

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">A receipt behind a teal payment card</title>
+  <defs>
+    <linearGradient id="sky" x2=".74" y2="1">
+      <stop stop-color="#6d402f"/><stop offset="1" stop-color="#221633"/>
+    </linearGradient>
+    <linearGradient id="a" x1=".2" y1="0" x2=".65" y2="1">
+      <stop stop-color="#ffdc75"/><stop offset="1" stop-color="#ff8b4a"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="31" fill="url(#sky)" stroke="#ffdc75" stroke-width="2" stroke-opacity=".5"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M13 42V33Q13 13 34 13H55M73 115H94Q115 115 115 94V85" fill="none" stroke="#ffdc75" stroke-width="2" opacity=".25"/>
+    <path d="M38 21L45 26L52 21L59 26L66 21L73 26L80 21L87 26L94 21V89H38Z" fill="#f7fcff"/><path d="M48 39H81M48 48H64M76 48H81" fill="none" stroke="#6d402f" stroke-width="4"/><g transform="rotate(-8 61 80)"><rect x="22" y="58" width="81" height="44" rx="8" fill="#7bebf5" stroke="#221633" stroke-width="4"/><rect x="24" y="67" width="77" height="8" rx="0" fill="#221633"/><rect x="33" y="83" width="14" height="10" rx="3" fill="#6d402f"/><path d="M76 89H91" fill="none" stroke="#221633" stroke-width="4"/></g><g transform="translate(22 39) scale(0.8)"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z" fill="#ffdc75"/></g>
+  </g>
+</svg>

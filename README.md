@@ -1,4 +1,8 @@
+<img align="right" src=".github/icon.svg" width="84" height="84" alt="A receipt behind a teal payment card">
+
 # ERP POS Module
+
+[Discussions](https://github.com/ahmedsamirahmedsamir/erp-pos-module/discussions) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [MIT license](LICENSE)
 
 A comprehensive point of sale (POS) system for the LinearBits ERP system.
 
@@ -219,8 +223,8 @@ curl -X POST http://localhost:8080/api/v1/pos/gift-cards \
 
 ## License
 
-MIT License - see LICENSE file for details.
+See the [MIT License](LICENSE).
 
 ## Support
 
-For support and questions, please open an issue on GitHub or contact the LinearBits team.
+[Ask a question](https://github.com/ahmedsamirahmedsamir/erp-pos-module/discussions) or [report a bug](https://github.com/ahmedsamirahmedsamir/erp-pos-module/issues/new/choose). See [Support](SUPPORT.md) for what to include.
